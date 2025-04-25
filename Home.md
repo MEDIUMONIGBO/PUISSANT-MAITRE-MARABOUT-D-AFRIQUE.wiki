@@ -1,1 +1,0 @@
-Welcome to the PUISSANT-MAITRE-MARABOUT-D-AFRIQUE wiki!
